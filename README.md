@@ -5,7 +5,7 @@
 
 
 <p align="center">
-  💻 Estudante de <b>Análise e Desenvolvimento de Sistemas</b> <br/>
+  💻 Formada em <b>Análise e Desenvolvimento de Sistemas</b> <br/>
   🎯 Apaixonada por tecnologia, design e desenvolvimento mobile <br/>
   📍 Rio de Janeiro, RJ — Brasil
 </p>
